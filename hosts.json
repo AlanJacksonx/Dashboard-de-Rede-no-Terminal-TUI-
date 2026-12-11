@@ -1,0 +1,86 @@
+{
+  "geral": [
+    {
+      "name": "Cloudflare DNS",
+      "host": "1.1.1.1",
+      "port": 443
+    },
+    {
+      "name": "Google DNS",
+      "host": "8.8.8.8",
+      "port": 53
+    },
+    {
+      "name": "GitHub",
+      "host": "github.com",
+      "port": 443
+    },
+    {
+      "name": "Google",
+      "host": "google.com",
+      "port": 443
+    },
+    {
+      "name": "Getaway local",
+      "host": "10.251.8.254"
+    }
+  ],
+  "dns": [
+    {
+      "name": "Cloudflare Primary",
+      "host": "1.1.1.1",
+      "port": 53
+    },
+    {
+      "name": "Cloudflare Secondary",
+      "host": "1.0.0.1",
+      "port": 53
+    },
+    {
+      "name": "Google Primary",
+      "host": "8.8.8.8",
+      "port": 53
+    },
+    {
+      "name": "Google Secondary",
+      "host": "8.8.4.4",
+      "port": 53
+    },
+    {
+      "name": "Quad9",
+      "host": "9.9.9.9",
+      "port": 53
+    },
+    {
+      "name": "OpenDNS",
+      "host": "208.67.222.222",
+      "port": 53
+    }
+  ],
+  "games": [
+    {
+      "name": "Riot / LoL BR",
+      "host": "104.160.131.3"
+    },
+    {
+      "name": "Steam Store",
+      "host": "store.steampowered.com",
+      "port": 443
+    },
+    {
+      "name": "Discord",
+      "host": "discord.com",
+      "port": 443
+    },
+    {
+      "name": "Twitch",
+      "host": "twitch.tv",
+      "port": 443
+    },
+    {
+      "name": "Cloudflare Warp",
+      "host": "1.1.1.1",
+      "port": 443
+    }
+  ]
+}
